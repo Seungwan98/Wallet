@@ -68,16 +68,19 @@ final class TWWalletManager {
     guard let privateKey = PrivateKey(data: privateKeyData) else {
       throw NSError()
     }
-    
-    // PublicKey → Address 파생 (Ethereum)
-    let publicKey = privateKey.getPublicKeySecp256k1(compressed: false)
+//    
+//    // PublicKey → Address 파생 (Ethereum)
+//    let publicKey = privateKey.getPublicKeySecp256k1(compressed: false)
     
     let address = CoinType.ethereum.deriveAddress(privateKey: privateKey)
     
     return (privateKeyData, address)
   }
+
   
   func walletExists() -> Bool {
     return (try? keyStore.loadPrivateKey()) != nil
   }
+
+  
 }

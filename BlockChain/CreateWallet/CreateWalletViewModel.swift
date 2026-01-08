@@ -8,7 +8,7 @@ import SwiftUI
 import WalletCore
 
 @MainActor
-final class TWWalletViewModel: ObservableObject {
+final class CreateWalletViewModel: ObservableObject {
   @Published var address: String = ""
   @Published var mnemonic: String = ""
   @Published var created = false
@@ -26,4 +26,6 @@ final class TWWalletViewModel: ObservableObject {
     }
 
   }
+  
+
 }

@@ -11,9 +11,7 @@ import SwiftUI
 struct BlockChainApp: App {
     var body: some Scene {
         WindowGroup {
-            NavigationStack {
-                WalletHomeView()
-            }
+            MainTabView()
         }
     }
 }
